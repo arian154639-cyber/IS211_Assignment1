@@ -1,4 +1,3 @@
-
 class ListDivideException(Exception):
     def __init__(self, message, warning_text=None):
         super().__init__(message)
@@ -7,7 +6,6 @@ class ListDivideException(Exception):
     def __str__(self):
         if self.warning_text is not None:
             return f'{self.args[0]} (Warning Text: {self.warning_text})'
-
 
 def list_divide(numbers, divide=2):
     """
@@ -24,7 +22,6 @@ def list_divide(numbers, divide=2):
         if num % divide == 0:
             count += 1
     return count
-
 
 def test_list_divide():
     """

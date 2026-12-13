@@ -12,5 +12,3 @@ if __name__ == "__main__":
 
     print(Book1.display())
     print(Book2.display())
-    
-    
