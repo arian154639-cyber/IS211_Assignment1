@@ -6,7 +6,7 @@ class ListDivideException(Exception):
         
     def __str__(self):
         if self.warning_text is not None:
-            return f"{self.args[0]} (Warning Text: {self.warning_text})"
+            return f'{self.args[0]} (Warning Text: {self.warning_text})'
 
 
 def list_divide(numbers, divide=2):
@@ -14,10 +14,10 @@ def list_divide(numbers, divide=2):
     The function returns the number of elements in the numbers list that are divisible by divide
     """
     if not isinstance(numbers, list):
-        raise ListDivideException("Only lists allowed.")
+        raise ListDivideException('Only lists allowed.')
     
     if not isinstance(divide, (int)):
-        raise ListDivideException("Divider must be an integer.")
+        raise ListDivideException('Divider must be an integer.')
     
     count = 0
     for num in numbers:
